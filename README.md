@@ -6,7 +6,7 @@
 <!-- Typing intro -->
 <p align="center">
   <a href="https://adityakapse.online">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=48&lines=Software+Engineer+with+3%2B+years+of+experience;Shipped+JioTV%2B+to+100M%2B+users+on+Smart+TVs;Backend%2C+cloud+and+AI+in+Python+and+Java;MSc+Computer+Science+(AI)+%40+Trinity+College+Dublin;Open+to+software+and+AI+engineering+roles+in+Ireland" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=48&lines=Software+Engineer+with+3%2B+years+of+experience;Shipped+JioTV%2B+Smart+TV+web+apps+to+100M%2B+users;Backend%2C+cloud+and+AI+in+Python+and+Java;MSc+Computer+Science+(AI)+%40+Trinity+College+Dublin;Open+to+software+and+AI+engineering+roles+in+Ireland" alt="Typing intro"/>
   </a>
 </p>
 
@@ -54,9 +54,9 @@ class Aditya:
         return "Looking for software and AI engineering roles in Ireland"
 ```
 
-I'm a Software Engineer with 3+ years of experience at **Jio Platforms Limited**, where I went from Graduate Engineer to SDE 2. I worked on the JioTV apps that millions of people in India use on their TVs and phones, and on the backend services behind them (FastAPI, Spring Boot, Kafka), with cloud work on AWS, Kubernetes and Terraform. I then did an MSc in Computer Science (AI) at **Trinity College Dublin**, which is where I went deep into AI: my dissertation tested how reliable LLMs are at grading code, and I built an AI agent for hotel revenue analytics and a GPT-style Transformer from scratch.
+I'm a Software Engineer with 3+ years of experience at **Jio Platforms Limited**, where I went from Graduate Engineer to SDE 2. I worked on the JioTV web and Smart TV web apps that millions of people in India use, and on the backend services behind them (FastAPI, Spring Boot, Kafka), with cloud work on AWS, Kubernetes and Terraform. I then did an MSc in Computer Science (AI) at **Trinity College Dublin**, which is where I went deep into AI: my dissertation tested how reliable LLMs are at grading code, and I built an AI agent for hotel revenue analytics and a GPT-style Transformer from scratch.
 
-I like problems where I have to learn something from zero. For example, I built 360° video streaming for IPL with no internal knowledge to start from, and I learned Tizen and webOS on the job to ship JioTV+.
+I like problems where I have to learn something from zero. For example, I built 360° video streaming for IPL with no internal knowledge to start from, and I picked up new platforms on the job to ship JioTV+.
 
 <details>
 <summary><b>🗺️ My path so far (click to expand)</b></summary>
@@ -93,7 +93,7 @@ gitGraph
 
 | | Number | Where it comes from |
 |:-:|:--|:--|
-| 📺 | **100M+ users** | JioTV+ on Samsung (Tizen) and LG (webOS) Smart TVs |
+| 📺 | **100M+ users** | JioTV+ Smart TV web apps built in React and TypeScript |
 | 🔌 | **14+ platforms** | Integrated into JioTV+ (such as Amazon Prime Video and Disney+) |
 | 🚀 | **30% faster deploys** | Docker + Jenkins CI/CD pipelines |
 | ⚡ | **25% lower latency** | Redis caching on Node.js REST APIs serving millions of requests a day |
@@ -115,9 +115,9 @@ gitGraph
 - Built REST APIs in **Java and Spring Boot** with PostgreSQL, using object-oriented design.
 - Built event-driven microservices on **Kafka**. Solved dual-write consistency with the **transactional outbox** pattern and **idempotent consumers**, and handled distributed transactions with the **Saga** pattern.
 - Wrote **Dockerfiles and Jenkins CI/CD** pipelines across environments, which cut deployment time by **30%**. Infrastructure ran on **AWS with Kubernetes and Terraform**.
-- Led development of **JioTV+** in **React and TypeScript** for **100M+ users** on Samsung (Tizen) and LG (webOS) TVs. Cut load time, memory use and bundle size on low-resource TVs with Webpack and Babel.
+- Led development of **JioTV+ Smart TV web apps** in **React and TypeScript** for **100M+ users**. Cut load time, memory use and bundle size on low-resource TVs with Webpack and Babel.
 - Integrated JioTV+ with **14+ partner platforms**, turning requirements from product owners into specs and working with product, design, QA and partner companies.
-- Built a reusable **TypeScript navigation library** for TV remote input that other Jio TV apps adopted.
+- Built a reusable **TypeScript navigation library** for TV remote navigation that other Jio Smart TV web apps adopted.
 - Was on call for production: traced issues on Linux servers through logs and networking in **Kibana and CloudWatch** to the root cause. Tracked feature adoption in Kibana and CleverTap.
 - Mentored junior engineers through code reviews, in an Agile/Scrum team.
 
@@ -321,7 +321,7 @@ flowchart LR
 | **GenAI** | LLMs · RAG · Graph RAG · LangChain · MCP · AI agents · agentic workflows · tool calling · prompt engineering · LLM evals · guardrails · Ollama · Nvidia NIM · Streamlit |
 | **ML & data** | PyTorch · Transformers · NumPy · Pandas · Matplotlib · Plotly · R (brms, Stan, ggplot2) · Apache Lucene · computer vision (HOG, CNN) · Databricks · Power BI |
 | **Backend** | REST APIs · microservices · event-driven design · transactional outbox · Saga · pgvector · Redis Streams · CloudNativePG · OAuth 2.0 · OpenID Connect |
-| **Frontend** | Tizen · webOS · KaiOS · WebGL · HLS/DASH streaming · Storybook · React Testing Library · Playwright · WCAG accessibility |
+| **Frontend** | KaiOS · WebGL · HLS/DASH streaming · Storybook · React Testing Library · Playwright · WCAG accessibility |
 | **Cloud & ops** | AWS (EKS, S3, CloudWatch) · Kibana · CleverTap · CI/CD · on call for live events |
 | **Testing** | Pytest · JUnit · Jest · Cypress |
 | **AI coding tools** | Claude Code (my main coding agent) · Cursor · Codex |
@@ -418,7 +418,7 @@ flowchart LR
 <summary><b>💬 Ask me about...</b></summary>
 <br/>
 
-- Shipping web apps on Smart TVs (Tizen, webOS) and feature phones (KaiOS)
+- Making Smart TV web apps fast on low-resource TVs, and web apps on feature phones (KaiOS)
 - Getting 360° video to work in a browser for live IPL streams
 - When to trust an LLM and when to keep a human in the loop
 - Outbox, Saga and idempotency: keeping events consistent across microservices
