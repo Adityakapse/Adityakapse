@@ -6,7 +6,7 @@
 <!-- Typing intro -->
 <p align="center">
   <a href="https://adityakapse.online">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=48&lines=Software+Engineer+with+3%2B+years+of+experience;Shipped+JioTV%2B+Smart+TV+web+apps+to+100M%2B+users;Backend%2C+cloud+and+AI+in+Python+and+Java;MSc+Computer+Science+(AI)+%40+Trinity+College+Dublin;Open+to+software+and+AI+engineering+roles+in+Ireland" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=860&height=46&lines=Software+Engineer+with+3%2B+years+of+experience;Shipped+JioTV%2B+Smart+TV+web+apps+to+100M%2B+users;Backend%2C+cloud+and+AI+in+Python+and+Java;MSc+Computer+Science+(AI)+%40+Trinity+College+Dublin;Open+to+software+and+AI+engineering+roles+in+Ireland" alt="Typing intro"/>
   </a>
 </p>
 
