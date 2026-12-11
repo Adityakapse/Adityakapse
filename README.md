@@ -377,10 +377,6 @@ flowchart LR
     <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg"/>
     <img src="./profile/stats-light.svg" height="170" alt="GitHub stats"/>
   </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg"/>
-    <img src="./profile/top-langs-light.svg" height="170" alt="Top languages"/>
-  </picture>
 </p>
 
 <p align="center">
