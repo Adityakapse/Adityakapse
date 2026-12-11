@@ -6,7 +6,7 @@
 <!-- Typing intro -->
 <p align="center">
   <a href="https://adityakapse.online">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=48&lines=Full+stack+engineer%2C+3+years+at+Jio+Platforms;Shipped+JioTV%2B+to+100M%2B+users+on+Smart+TVs;Backend%2C+cloud+and+GenAI+in+Python+and+Java;MSc+Computer+Science+(AI)+%40+Trinity+College+Dublin;Open+to+roles+in+Ireland%3A+no+sponsorship+needed" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=48&lines=Software+Engineer+with+3%2B+years+of+experience;Shipped+JioTV%2B+to+100M%2B+users+on+Smart+TVs;Backend%2C+cloud+and+AI+in+Python+and+Java;MSc+Computer+Science+(AI)+%40+Trinity+College+Dublin;Open+to+software+and+AI+engineering+roles+in+Ireland" alt="Typing intro"/>
   </a>
 </p>
 
@@ -19,7 +19,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Location-Dublin%2C%20Ireland-203a43?style=flat-square&logo=googlemaps&logoColor=white" alt="Location"/>
-  <img src="https://img.shields.io/badge/Work%20permit-Stamp%201G%20%C2%B7%20no%20sponsorship%20needed-2ea44f?style=flat-square" alt="Stamp 1G"/>
   <img src="https://img.shields.io/badge/LeetCode-300%2B%20solved-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode"/>
   <img src="https://komarev.com/ghpvc/?username=Adityakapse&style=flat-square&color=58A6FF&label=Profile+views" alt="Profile views"/>
 </p>
@@ -43,20 +42,19 @@
 class Aditya:
     name      = "Aditya Kapse"
     based_in  = "Dublin, Ireland"            # from Mumbai, India
-    role      = "Software Engineer: full stack, backend, cloud, GenAI"
-    exp_years = 3                            # Jio Platforms Limited, 2 promotions
+    role      = "Software Engineer"
+    exp_years = "3+"                         # Jio Platforms Limited, 2 promotions
     education = ["MSc Computer Science (AI), Trinity College Dublin · 1:1",
-                 "B.E. Electronics & Communication, RAIT Mumbai"]
-    work_auth = "Stamp 1G (Third Level Graduate Programme), no sponsorship needed"
+                 "B.E. Electronics & Communication, University of Mumbai"]
     strengths = ["learning new things fast",
                  "solving problems step by step",
                  "explaining tech clearly to non-technical people"]
 
     def currently(self):
-        return "Looking for software, backend and AI engineering roles in Ireland"
+        return "Looking for software and AI engineering roles in Ireland"
 ```
 
-I started in frontend, building the JioTV apps that millions of people in India watch on their TVs and phones. Over three years at **Jio Platforms Limited** I moved from Graduate Engineer to SDE 2. Along the way I picked up backend work (FastAPI, Spring Boot, Kafka), cloud (AWS, Kubernetes, Terraform) and finally GenAI, when I built an internal RAG tool for our engineers. I then did an MSc at **Trinity College Dublin** to go deeper into AI and distributed systems, and my dissertation was on how reliable LLMs are at grading code.
+I'm a Software Engineer with 3+ years of experience at **Jio Platforms Limited**, where I went from Graduate Engineer to SDE 2. I worked on the JioTV apps that millions of people in India use on their TVs and phones, and on the backend services behind them (FastAPI, Spring Boot, Kafka), with cloud work on AWS, Kubernetes and Terraform. I then did an MSc in Computer Science (AI) at **Trinity College Dublin**, which is where I went deep into AI: my dissertation tested how reliable LLMs are at grading code, and I built an AI agent for hotel revenue analytics and a GPT-style Transformer from scratch.
 
 I like problems where I have to learn something from zero. For example, I built 360° video streaming for IPL with no internal knowledge to start from, and I learned Tizen and webOS on the job to ship JioTV+.
 
@@ -66,7 +64,7 @@ I like problems where I have to learn something from zero. For example, I built 
 
 ```mermaid
 gitGraph
-  commit id: "2018 B.E. at RAIT Mumbai"
+  commit id: "2018 B.E. University of Mumbai"
   commit id: "2019 IEEE event winner"
   commit id: "2021 Intern at Exposys"
   commit id: "2022 Paper published"
@@ -96,14 +94,12 @@ gitGraph
 | | Number | Where it comes from |
 |:-:|:--|:--|
 | 📺 | **100M+ users** | JioTV+ on Samsung (Tizen) and LG (webOS) Smart TVs |
-| 🏏 | **10M+ concurrent users** | 360° video streaming during IPL |
 | 🔌 | **14+ platforms** | Integrated into JioTV+ (such as Amazon Prime Video and Disney+) |
 | 🚀 | **30% faster deploys** | Docker + Jenkins CI/CD pipelines |
 | ⚡ | **25% lower latency** | Redis caching on Node.js REST APIs serving millions of requests a day |
 | 🐍 | **20% faster responses** | Async FastAPI services and tuned PostgreSQL queries |
 | 🧠 | **93.21% accuracy** | MathGPT, a GPT-style Transformer I trained from scratch |
 | ✅ | **11,000+ gradings** | MSc dissertation on LLM grading of programming assignments |
-| 🛡️ | **99.9% availability** | Distributed Traffic System on AWS EKS |
 
 ---
 
@@ -115,18 +111,17 @@ gitGraph
 <summary><b>Software Development Engineer 2</b> · Jio Platforms Limited · Mumbai · <i>Jul 2024 to Jul 2025</i></summary>
 <br/>
 
-- Built a production **RAG tool** in Python with **LangChain and pgvector** that lets engineers ask questions about Jio's internal docs through LLMs, using prompt engineering to keep answers grounded.
 - Built backend services in **FastAPI** with async processing and tuned **PostgreSQL** queries, which cut response times by **20%**. Covered them with unit and integration tests in **Pytest**.
 - Built REST APIs in **Java and Spring Boot** with PostgreSQL, using object-oriented design.
 - Built event-driven microservices on **Kafka**. Solved dual-write consistency with the **transactional outbox** pattern and **idempotent consumers**, and handled distributed transactions with the **Saga** pattern.
 - Wrote **Dockerfiles and Jenkins CI/CD** pipelines across environments, which cut deployment time by **30%**. Infrastructure ran on **AWS with Kubernetes and Terraform**.
-- Led frontend development of **JioTV+** in **React and TypeScript** for **100M+ users** on Samsung (Tizen) and LG (webOS) TVs. Cut load time, memory use and bundle size on low-resource TVs with Webpack and Babel.
+- Led development of **JioTV+** in **React and TypeScript** for **100M+ users** on Samsung (Tizen) and LG (webOS) TVs. Cut load time, memory use and bundle size on low-resource TVs with Webpack and Babel.
 - Integrated JioTV+ with **14+ partner platforms**, turning requirements from product owners into specs and working with product, design, QA and partner companies.
 - Built a reusable **TypeScript navigation library** for TV remote input that other Jio TV apps adopted.
 - Was on call for production: traced issues on Linux servers through logs and networking in **Kibana and CloudWatch** to the root cause. Tracked feature adoption in Kibana and CleverTap.
 - Mentored junior engineers through code reviews, in an Agile/Scrum team.
 
-`Python` `FastAPI` `Java` `Spring Boot` `Kafka` `PostgreSQL` `pgvector` `LangChain` `React` `TypeScript` `Docker` `Jenkins` `AWS` `Kubernetes` `Terraform`
+`Python` `FastAPI` `Java` `Spring Boot` `Kafka` `PostgreSQL` `React` `TypeScript` `Docker` `Jenkins` `AWS` `Kubernetes` `Terraform`
 
 </details>
 
@@ -134,7 +129,7 @@ gitGraph
 <summary><b>Software Development Engineer 1</b> · Jio Platforms Limited · Mumbai · <i>Aug 2023 to Jul 2024</i></summary>
 <br/>
 
-- Owned **360° video streaming** end to end, from research to production, built from scratch with **Three.js, WebGL**, the Canvas API and Media Source Extensions. It ran during **IPL** for **10M+ concurrent users**. Nobody at Jio had built this before, so I started with proofs of concept and learned it on my own.
+- Owned **360° video streaming** end to end, from research to production, built from scratch with **Three.js, WebGL**, the Canvas API and Media Source Extensions. It ran live during **IPL** matches. Nobody at Jio had built this before, so I started with proofs of concept and learned it on my own.
 - Added **Redis caching** to **Node.js** REST APIs serving millions of requests a day, which cut latency by **25%**.
 - Built an internal client **SDK** that standardised API integration across teams, and supported the teams using it.
 - Maintained JioTV on **KaiOS** feature phones for **1M+ daily active users**, fixing production and device-specific bugs under strict SLAs.
@@ -227,7 +222,7 @@ A GPT-style Transformer trained from scratch on datasets I generated, with the f
 Drivers book road segments, and the system must never double-book a segment or lose an event.
 
 - **7 microservices** on **AWS EKS** with REST APIs and consumer-group load balancing.
-- Automatic database failover with **CloudNativePG**, giving **99.9% availability**.
+- Automatic database failover with **CloudNativePG**.
 - Handled concurrent bookings and dropped events with the transactional outbox, pessimistic locking, idempotent consumers and dead letter queues, for **zero message loss**.
 
 ```mermaid
@@ -344,24 +339,31 @@ flowchart LR
       <b>M.Sc. Computer Science (Artificial Intelligence)</b><br/>
       🏅 <b>1:1</b> · Sep 2025 to Sep 2026
       <br/><br/>
-      <b>Top modules</b><br/>
-      Advanced Software Engineering · <b>82%</b><br/>
-      Applied Statistical Modelling · <b>80%</b><br/>
-      Data Visualisation · <b>79%</b><br/>
-      Machine Learning · <b>79%</b>
-      <br/><br/>
-      <sub>Also: Distributed Systems, Knowledge & Data Engineering, Text Analytics, Adaptive Applications</sub>
+      <b>Modules</b><br/>
+      Machine Learning<br/>
+      Artificial Intelligence<br/>
+      Knowledge & Data Engineering<br/>
+      Advanced Software Engineering<br/>
+      Distributed Systems<br/>
+      Text Analytics<br/>
+      Adaptive Applications<br/>
+      Applied Statistical Modelling<br/>
+      Data Visualisation
     </td>
     <td width="50%" valign="top">
-      <h3>Ramrao Adik Institute of Technology</h3>
+      <h3>University of Mumbai</h3>
       <b>B.E. Electronics & Communication</b><br/>
       🏅 <b>75%, First Class</b> · Jul 2018 to May 2022
+      <br/><br/>
+      <b>Modules</b><br/>
+      Algorithms & Data Structures<br/>
+      Big Data Analytics<br/>
+      Networks<br/>
+      Image Processing & Machine Learning
       <br/><br/>
       <b>Highlights</b><br/>
       📄 Published research on face recognition (HOG + CNN)<br/>
       🏆 IEEE 2019: designed and ran the event that won Best Non-Technical Event
-      <br/><br/>
-      <sub>Modules: Algorithms & Data Structures, Big Data Analytics, Networks, Image Processing & ML</sub>
     </td>
   </tr>
 </table>
@@ -417,7 +419,7 @@ flowchart LR
 <br/>
 
 - Shipping web apps on Smart TVs (Tizen, webOS) and feature phones (KaiOS)
-- Getting 360° video to work in a browser for millions of live viewers
+- Getting 360° video to work in a browser for live IPL streams
 - When to trust an LLM and when to keep a human in the loop
 - Outbox, Saga and idempotency: keeping events consistent across microservices
 
@@ -427,7 +429,7 @@ flowchart LR
 
 ## 📫 Let's talk
 
-I'm looking for **software, backend and AI engineering roles in Ireland**. I'm on **Stamp 1G**, so no sponsorship is needed.
+I'm looking for **software and AI engineering roles in Ireland**.
 
 <p align="center">
   <a href="mailto:adityakapse0222@gmail.com"><img src="https://img.shields.io/badge/Say%20hello-adityakapse0222%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
